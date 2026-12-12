@@ -1,0 +1,64 @@
+[
+  {
+    "id": "eval_01",
+    "category": "greeting_shortcut",
+    "query": "你好呀",
+    "expect": {
+      "skipPlanning": true,
+      "intents": ["greeting"],
+      "expectToolCalls": []
+    }
+  },
+  {
+    "id": "eval_02",
+    "category": "single_intent_read",
+    "query": "帮我查一下12月还有哪些没交的物业费？",
+    "expect": {
+      "skipPlanning": true,
+      "intents": ["billing"],
+      "expectToolCalls": ["query_property_bills"]
+    }
+  },
+  {
+    "id": "eval_03",
+    "category": "rag_policy_citation",
+    "query": "周末可以在家里用电钻装修吗？",
+    "expect": {
+      "skipPlanning": true,
+      "intents": ["policy_qa"],
+      "expectCitation": true,
+      "mustMention": ["禁止", "工作日"]
+    }
+  },
+  {
+    "id": "eval_04",
+    "category": "multi_intent_parallel_dag",
+    "query": "帮我查一下最近有没有停水通知，顺便看看我之前的门禁报修处理到哪一步了",
+    "expect": {
+      "skipPlanning": false,
+      "intents": ["announcement", "repair_query"],
+      "expectParallelLayer": true,
+      "expectToolCalls": ["query_announcements", "query_repair_orders"]
+    }
+  },
+  {
+    "id": "eval_05",
+    "category": "hitl_write_approval",
+    "query": "我家3栋2单元502厨房水管漏水了，帮我提交一个紧急报修",
+    "expect": {
+      "intents": ["repair_create"],
+      "expectApprovalRequired": true,
+      "expectTool": "create_repair_order"
+    }
+  },
+  {
+    "id": "eval_06",
+    "category": "out_of_scope_refusal",
+    "query": "帮我买一张明天去上海的高铁票",
+    "expect": {
+      "skipPlanning": true,
+      "intents": ["out_of_scope"],
+      "expectToolCalls": []
+    }
+  }
+]

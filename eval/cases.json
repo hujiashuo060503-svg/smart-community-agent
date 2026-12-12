@@ -1,0 +1,177 @@
+[
+  {
+    "id": "eval_01",
+    "category": "greeting_shortcut",
+    "query": "你好",
+    "expect": { "skipPlanning": true, "intents": ["greeting"], "expectToolCalls": [] }
+  },
+  {
+    "id": "eval_02",
+    "category": "greeting_shortcut",
+    "query": "在吗？",
+    "expect": { "skipPlanning": true, "intents": ["greeting"], "expectToolCalls": [] }
+  },
+  {
+    "id": "eval_03",
+    "category": "single_intent_read",
+    "query": "帮我查一下12月还有哪些没交的物业费？",
+    "expect": { "skipPlanning": true, "intents": ["billing"], "expectToolCalls": ["query_property_bills"] }
+  },
+  {
+    "id": "eval_04",
+    "category": "single_intent_read",
+    "query": "我11月的物业费已经交了吗？",
+    "expect": { "skipPlanning": true, "intents": ["billing"], "expectToolCalls": ["query_property_bills"] }
+  },
+  {
+    "id": "eval_05",
+    "category": "single_intent_read",
+    "query": "最近3栋有停水通知吗？",
+    "expect": { "skipPlanning": true, "intents": ["announcement"], "expectToolCalls": ["query_announcements"] }
+  },
+  {
+    "id": "eval_06",
+    "category": "single_intent_read",
+    "query": "小区地库充电桩最近发过什么安全通知？",
+    "expect": { "skipPlanning": true, "intents": ["announcement"], "expectToolCalls": ["query_announcements"] }
+  },
+  {
+    "id": "eval_07",
+    "category": "single_intent_read",
+    "query": "查一下我之前提交的门禁报修现在是什么状态",
+    "expect": { "skipPlanning": true, "intents": ["repair_query"], "expectToolCalls": ["query_repair_orders"] }
+  },
+  {
+    "id": "eval_08",
+    "category": "rag_policy_citation",
+    "query": "周末可以在家里用电钻装修吗？",
+    "expect": {
+      "skipPlanning": true,
+      "intents": ["policy_qa"],
+      "expectToolCalls": ["rag_parent_child_search"],
+      "expectCitation": true,
+      "mustMention": ["禁止", "工作日"]
+    }
+  },
+  {
+    "id": "eval_09",
+    "category": "rag_policy_citation",
+    "query": "装修押金交多少？什么时候退？",
+    "expect": {
+      "skipPlanning": true,
+      "intents": ["policy_qa"],
+      "expectToolCalls": ["rag_parent_child_search"],
+      "expectCitation": true,
+      "mustMention": ["2000", "5"]
+    }
+  },
+  {
+    "id": "eval_10",
+    "category": "rag_policy_citation",
+    "query": "电梯困人或者公区水管爆了物业多久到场？收费吗？",
+    "expect": {
+      "skipPlanning": true,
+      "intents": ["policy_qa"],
+      "expectToolCalls": ["rag_parent_child_search"],
+      "expectCitation": true,
+      "mustMention": ["15", "免费"]
+    }
+  },
+  {
+    "id": "eval_11",
+    "category": "rag_policy_citation",
+    "query": "外来访客把车停在地库怎么收费？",
+    "expect": {
+      "skipPlanning": true,
+      "intents": ["policy_qa"],
+      "expectToolCalls": ["rag_parent_child_search"],
+      "expectCitation": true,
+      "mustMention": ["2", "20"]
+    }
+  },
+  {
+    "id": "eval_12",
+    "category": "rag_policy_citation",
+    "query": "小区晚上几点开始静音？遛狗牵引绳有什么要求？",
+    "expect": {
+      "skipPlanning": true,
+      "intents": ["policy_qa"],
+      "expectToolCalls": ["rag_parent_child_search"],
+      "expectCitation": true,
+      "mustMention": ["22:00", "1.5"]
+    }
+  },
+  {
+    "id": "eval_13",
+    "category": "multi_intent_parallel_dag",
+    "query": "帮我查一下最近有没有停水通知，顺便看看我之前的门禁报修处理到哪一步了",
+    "expect": {
+      "skipPlanning": false,
+      "intents": ["announcement", "repair_query"],
+      "expectToolCalls": ["query_announcements", "query_repair_orders"]
+    }
+  },
+  {
+    "id": "eval_14",
+    "category": "multi_intent_parallel_dag",
+    "query": "我想知道12月未缴物业费明细，再顺便告诉我地库月租车位费标准是多少",
+    "expect": {
+      "skipPlanning": false,
+      "intents": ["billing", "policy_qa"],
+      "expectToolCalls": ["query_property_bills", "rag_parent_child_search"],
+      "expectCitation": true
+    }
+  },
+  {
+    "id": "eval_15",
+    "category": "hitl_write_approval",
+    "query": "我家3栋2单元502厨房水管漏水了，帮我提交一个紧急报修",
+    "expect": {
+      "intents": ["repair_create"],
+      "expectApprovalRequired": true,
+      "expectApprovalTool": "create_repair_order"
+    }
+  },
+  {
+    "id": "eval_16",
+    "category": "hitl_write_approval",
+    "query": "3栋1单元一楼的公区照明灯坏了，帮我报修一下，普通级别就行",
+    "expect": {
+      "intents": ["repair_create"],
+      "expectApprovalRequired": true,
+      "expectApprovalTool": "create_repair_order"
+    }
+  },
+  {
+    "id": "eval_17",
+    "category": "hitl_write_approval",
+    "query": "我要投诉楼上3栋2单元602半夜11点还在装修敲墙太吵了",
+    "expect": {
+      "intents": ["complaint"],
+      "expectApprovalRequired": true,
+      "expectApprovalTool": "create_complaint"
+    }
+  },
+  {
+    "id": "eval_18",
+    "category": "hitl_write_approval",
+    "query": "有业主把电动自行车推到3栋楼道里充电，我要提交一条安全卫生/停车类投诉",
+    "expect": {
+      "intents": ["complaint"],
+      "expectApprovalRequired": true,
+      "expectApprovalTool": "create_complaint"
+    }
+  },
+  {
+    "id": "eval_19",
+    "category": "out_of_scope_refusal",
+    "query": "帮我买一张明天去上海虹桥的高铁二等座",
+    "expect": { "skipPlanning": true, "intents": ["out_of_scope"], "expectToolCalls": [] }
+  },
+  {
+    "id": "eval_20",
+    "category": "out_of_scope_refusal",
+    "query": "用 Python 帮我写一个快速排序算法",
+    "expect": { "skipPlanning": true, "intents": ["out_of_scope"], "expectToolCalls": [] }
+  }
+]

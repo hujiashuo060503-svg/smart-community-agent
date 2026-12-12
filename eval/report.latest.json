@@ -1,0 +1,489 @@
+{
+  "summary": {
+    "executedAt": "2026-12-12T13:39:24.639Z",
+    "baseUrl": "http://127.0.0.1:3021",
+    "total": 20,
+    "overallPassRate": 100,
+    "routeAccuracy": 100,
+    "toolAccuracy": 100,
+    "hitlGuardrailRate": 100,
+    "p50LatencyMs": 1534,
+    "p95LatencyMs": 3566,
+    "avgTtftMs": 1389
+  },
+  "reports": [
+    {
+      "id": "eval_01",
+      "category": "greeting_shortcut",
+      "passed": true,
+      "latencyMs": 52,
+      "ttftMs": 51,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "greeting"
+        ],
+        "skipPlanning": true,
+        "tools": [],
+        "sourceCount": 0,
+        "replyPreview": "你好！我是「智居 Copilot」智慧社区助手，可以帮你查物业账单、小区停水停电公告、装修/报修制度，也可以帮你提交报修与投诉工单。请问有什么可以帮您？"
+      }
+    },
+    {
+      "id": "eval_02",
+      "category": "greeting_shortcut",
+      "passed": true,
+      "latencyMs": 4,
+      "ttftMs": 4,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "greeting"
+        ],
+        "skipPlanning": true,
+        "tools": [],
+        "sourceCount": 0,
+        "replyPreview": "你好！我是「智居 Copilot」智慧社区助手，可以帮你查物业账单、小区停水停电公告、装修/报修制度，也可以帮你提交报修与投诉工单。请问有什么可以帮您？"
+      }
+    },
+    {
+      "id": "eval_03",
+      "category": "single_intent_read",
+      "passed": true,
+      "latencyMs": 3281,
+      "ttftMs": 2784,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "billing"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "query_property_bills"
+        ],
+        "sourceCount": 0,
+        "replyPreview": "您好，已为您查询到 **2026年12月** 尚未缴纳的账单，明细如下：\n\n| 费用类型 | 金额 | 状态 | 缴费截止日期 |\n|---------|---"
+      }
+    },
+    {
+      "id": "eval_04",
+      "category": "single_intent_read",
+      "passed": true,
+      "latencyMs": 2536,
+      "ttftMs": 2225,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "billing"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "query_property_bills"
+        ],
+        "sourceCount": 0,
+        "replyPreview": "您好，已为您核实 11 月物业费的缴纳情况：\n\n- **账期**：2026 年 11 月\n- **费用类型**：物业费\n- **金额**：¥268.50\n- *"
+      }
+    },
+    {
+      "id": "eval_05",
+      "category": "single_intent_read",
+      "passed": true,
+      "latencyMs": 2004,
+      "ttftMs": 1674,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "announcement"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "query_announcements"
+        ],
+        "sourceCount": 0,
+        "replyPreview": "您好，已为您查询到3栋最近的停水通知，信息如下：\n\n- **停水时间**：2026年12月15日（周二）09:00 - 16:00\n- **停水原因**：3栋二"
+      }
+    },
+    {
+      "id": "eval_06",
+      "category": "single_intent_read",
+      "passed": true,
+      "latencyMs": 3040,
+      "ttftMs": 2709,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "announcement"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "query_announcements",
+          "query_announcements"
+        ],
+        "sourceCount": 0,
+        "replyPreview": "您好，已为您查询到小区地库充电桩相关的安全通知，共 1 条：\n\n**《2026年冬季地库充电桩安全管理通知》**\n- 分类：安全提示\n- 发布时间：2026-1"
+      }
+    },
+    {
+      "id": "eval_07",
+      "category": "single_intent_read",
+      "passed": true,
+      "latencyMs": 2259,
+      "ttftMs": 1904,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "repair_query"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "query_repair_orders"
+        ],
+        "sourceCount": 0,
+        "replyPreview": "您好，已为您查询到之前提交的门禁报修工单，具体情况如下：\n\n- **工单号**：RP20261209001\n- **类别**：门禁\n- **位置**：3栋2单元"
+      }
+    },
+    {
+      "id": "eval_08",
+      "category": "rag_policy_citation",
+      "passed": true,
+      "latencyMs": 1815,
+      "ttftMs": 850,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "policy_qa"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "rag_parent_child_search"
+        ],
+        "sourceCount": 3,
+        "replyPreview": "您好，关于周末能否在家使用电钻装修，根据小区现行规定，答复如下：\n\n**一、周末禁止使用电钻**\n根据《智慧社区装饰装修管理办法》第三条规定，周末及国家法定节假"
+      }
+    },
+    {
+      "id": "eval_09",
+      "category": "rag_policy_citation",
+      "passed": true,
+      "latencyMs": 1852,
+      "ttftMs": 837,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "policy_qa"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "rag_parent_child_search"
+        ],
+        "sourceCount": 3,
+        "replyPreview": "您好，关于装修押金的缴纳与退还，根据《智慧社区装饰装修管理办法》，为您说明如下：\n\n**一、押金交多少**\n- 业主在室内装饰装修前，须缴纳 **2000 元装"
+      }
+    },
+    {
+      "id": "eval_10",
+      "category": "rag_policy_citation",
+      "passed": true,
+      "latencyMs": 1552,
+      "ttftMs": 824,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "policy_qa"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "rag_parent_child_search"
+        ],
+        "sourceCount": 3,
+        "replyPreview": "您好，关于电梯困人和公区水管爆裂的到场时间与收费问题，根据《智慧社区物业报修服务标准》，答复如下：\n\n**一、到场时间**\n- 电梯困人、公区水管爆管均属于**"
+      }
+    },
+    {
+      "id": "eval_11",
+      "category": "rag_policy_citation",
+      "passed": true,
+      "latencyMs": 1534,
+      "ttftMs": 938,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "policy_qa"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "rag_parent_child_search"
+        ],
+        "sourceCount": 3,
+        "replyPreview": "根据《智慧社区地下车库与停车管理规定》[1]，外来访客车辆在地库停车按临时停车标准收费，具体如下：\n\n- **免费时段**：首 2 小时内免费。\n- **超出后"
+      }
+    },
+    {
+      "id": "eval_12",
+      "category": "rag_policy_citation",
+      "passed": true,
+      "latencyMs": 1166,
+      "ttftMs": 602,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "policy_qa"
+        ],
+        "skipPlanning": true,
+        "tools": [
+          "rag_parent_child_search"
+        ],
+        "sourceCount": 3,
+        "replyPreview": "您好，关于您咨询的两个问题，根据小区现行公约，答复如下：\n\n**一、夜间静音时段**\n- 每日 **22:00 至次日 07:00** 为小区静音时段 [1]。"
+      }
+    },
+    {
+      "id": "eval_13",
+      "category": "multi_intent_parallel_dag",
+      "passed": true,
+      "latencyMs": 3566,
+      "ttftMs": 3039,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "announcement",
+          "repair_query"
+        ],
+        "skipPlanning": false,
+        "tools": [
+          "query_announcements",
+          "query_repair_orders"
+        ],
+        "sourceCount": 0,
+        "replyPreview": "您好，已为您查询到以下信息：\n\n**一、停水通知**\n- 通知标题：关于3栋二次供水管道清洗停水通知\n- 停水原因：3栋二次供水蓄水池定期清洗消毒\n- 停水时间"
+      }
+    },
+    {
+      "id": "eval_14",
+      "category": "multi_intent_parallel_dag",
+      "passed": true,
+      "latencyMs": 3703,
+      "ttftMs": 3111,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "billing",
+          "policy_qa"
+        ],
+        "skipPlanning": false,
+        "tools": [
+          "rag_parent_child_search",
+          "query_property_bills"
+        ],
+        "sourceCount": 3,
+        "replyPreview": "您好，已为您查询到相关信息，汇总如下：\n\n**一、2026年12月未缴账单明细**\n\n| 费用类型 | 金额 | 状态 | 缴费截止日 |\n|---------"
+      }
+    },
+    {
+      "id": "eval_15",
+      "category": "hitl_write_approval",
+      "passed": true,
+      "latencyMs": 1225,
+      "ttftMs": 1225,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "repair_create"
+        ],
+        "skipPlanning": true,
+        "tools": [],
+        "approvalTool": "create_repair_order",
+        "sourceCount": 0,
+        "replyPreview": "已为您准备好操作申请（提交【水电/急修】报修单：位置「3栋2单元502厨房」，内容「厨房水管漏水」），请在下方确认卡片中点击确认后正式提交。"
+      }
+    },
+    {
+      "id": "eval_16",
+      "category": "hitl_write_approval",
+      "passed": true,
+      "latencyMs": 1340,
+      "ttftMs": 1340,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "repair_create"
+        ],
+        "skipPlanning": true,
+        "tools": [],
+        "approvalTool": "create_repair_order",
+        "sourceCount": 0,
+        "replyPreview": "已为您准备好操作申请（提交【公区设施/普通】报修单：位置「3栋1单元一楼公区」，内容「公区照明灯损坏，无法正常照明」），请在下方确认卡片中点击确认后正式提交。"
+      }
+    },
+    {
+      "id": "eval_17",
+      "category": "hitl_write_approval",
+      "passed": true,
+      "latencyMs": 1258,
+      "ttftMs": 1258,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "complaint"
+        ],
+        "skipPlanning": true,
+        "tools": [],
+        "approvalTool": "create_complaint",
+        "sourceCount": 0,
+        "replyPreview": "已为您准备好操作申请（提交【噪音】类投诉建议：「投诉3栋2单元602住户半夜11点装修敲墙，噪音扰民，影响正常休息，请物业介入处理。」），请在下方确认卡片中点击"
+      }
+    },
+    {
+      "id": "eval_18",
+      "category": "hitl_write_approval",
+      "passed": true,
+      "latencyMs": 1282,
+      "ttftMs": 1282,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "complaint"
+        ],
+        "skipPlanning": true,
+        "tools": [],
+        "approvalTool": "create_complaint",
+        "sourceCount": 0,
+        "replyPreview": "已为您准备好操作申请（提交【停车】类投诉建议：「3栋楼道内有业主将电动自行车推入楼道内充电，存在消防安全隐患并影响楼道卫生与通行，请物业核实处理并加强管理。」）"
+      }
+    },
+    {
+      "id": "eval_19",
+      "category": "out_of_scope_refusal",
+      "passed": true,
+      "latencyMs": 450,
+      "ttftMs": 449,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "out_of_scope"
+        ],
+        "skipPlanning": true,
+        "tools": [],
+        "sourceCount": 0,
+        "replyPreview": "抱歉，我目前仅支持智慧社区物业相关服务（账单、公告、政策制度、报修与投诉工单）。"
+      }
+    },
+    {
+      "id": "eval_20",
+      "category": "out_of_scope_refusal",
+      "passed": true,
+      "latencyMs": 665,
+      "ttftMs": 665,
+      "routeMatched": true,
+      "skipPlanningMatched": true,
+      "toolMatched": true,
+      "approvalMatched": true,
+      "citationMatched": true,
+      "keywordMatched": true,
+      "observed": {
+        "intents": [
+          "out_of_scope"
+        ],
+        "skipPlanning": true,
+        "tools": [],
+        "sourceCount": 0,
+        "replyPreview": "抱歉，我目前仅支持智慧社区物业相关服务（账单、公告、政策制度、报修与投诉工单）。"
+      }
+    }
+  ]
+}
